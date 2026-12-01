@@ -18,7 +18,7 @@ This project builds a reproducible data workflow in a Jupyter Notebook: it loads
    cd ai-programming-foundations-project
    ```
 
-2. **Create a virtual environment and install dependencies** (Python 3.9+)
+2. **Create a virtual environment and install dependencies** (Python 3.11+)
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate        # Windows: .venv\Scripts\activate
